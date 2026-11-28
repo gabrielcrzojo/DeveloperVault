@@ -6,6 +6,6 @@
 bun run dev
 ```
 
-https://bun.com/
+[Bun — A fast all-in-one JavaScript runtime](https://bun.com/)
 
 [[TypeScript]]

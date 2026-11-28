@@ -5,4 +5,5 @@ Na consulta, a busca encontra os conteúdos semanticamente mais relevantes, que 
 O LLM utiliza esse contexto para gerar uma resposta mais específica e fundamentada nos dados recuperados.  
 RAG **não modifica nem treina novamente o modelo**; ele adiciona informações externas durante a execução.
 
-[[LLM]]
+[[AI]]
+[[NLP]]
