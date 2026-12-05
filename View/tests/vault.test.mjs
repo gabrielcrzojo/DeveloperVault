@@ -79,6 +79,38 @@ test('new, renamed and deleted notes are reflected on the next generation', asyn
   assert.equal((await createVault(directory)).notes.length, 1);
 });
 
+test('local note images resolve under a Pages subpath without creating graph edges', async (t) => {
+  const directory = await fixture(t, {
+    'React.md': '![Estado e interface](../View/assets/notes/Frontend/react.png "Fluxo do React")\n\n![Remota](https://example.com/image.png)\n\n![Inválida](javascript:alert%281%29)',
+    'Nested/Example.md': '![Diagrama](../../View/assets/notes/AI/agente.png)',
+  });
+  const vault = await createVault(directory);
+  const html = vault.notes.find((note) => note.id === 'React').html;
+  assert.match(html, /src="assets\/notes\/Frontend\/react.png"/);
+  assert.match(html, /alt="Estado e interface" title="Fluxo do React"/);
+  assert.match(html, /src="https:\/\/example.com\/image.png"/);
+  assert.doesNotMatch(html, /src="javascript:/);
+  assert.equal(new URL('assets/notes/Frontend/react.png', 'https://example.com/DeveloperVault/').pathname, '/DeveloperVault/assets/notes/Frontend/react.png');
+  assert.match(vault.notes.find((note) => note.id === 'Nested/Example').html, /src="assets\/notes\/AI\/agente.png"/);
+  assert.equal(vault.links.length, 0);
+  assert.deepEqual(vault.unresolved, []);
+});
+
+test('Obsidian image dimensions keep logos compact with clean accessible labels', async (t) => {
+  const directory = await fixture(t, {
+    'React.md': '![Logo de React|24x24](../View/assets/icons/react.svg) [React — site oficial](https://react.dev/)\n\n![Diagrama|640](../View/assets/notes/Frontend/react.png)\n\n![Texto | livre](https://example.com/image.png)',
+  });
+  const vault = await createVault(directory);
+  const html = vault.notes[0].html;
+  assert.match(html, /src="assets\/icons\/react.svg" alt="Logo de React" width="24" height="24" class="technology-icon"/);
+  assert.match(html, /alt="Diagrama" width="640"/);
+  assert.match(html, /alt="Texto \| livre"/);
+  assert.doesNotMatch(html, /alt="Logo de React\|/);
+  assert.match(html, /href="https:\/\/react.dev\/" target="_blank" rel="noopener noreferrer"/);
+  assert.equal(vault.links.length, 0);
+  assert.deepEqual(vault.unresolved, []);
+});
+
 test('hidden folders are excluded and ambiguous titles do not silently link to the wrong note', async (t) => {
   const directory = await fixture(t, {
     'Stack.md': '[[Note]]\n[[A/Note]]',

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="810" viewBox="0 0 1000 810" role="img" aria-labelledby="title desc">
+<title id="title">Uma aplicação, várias responsabilidades</title>
+<desc id="desc">Interface: Conteúdo, interação e feedback. Regras e serviços: Operações, permissões e integrações. Dados: Persistência, consultas e consistência. Operação: Entrega, observação e recuperação</desc>
+<rect width="100%" height="100%" rx="24" fill="#101827"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#94a3b8"/></marker></defs>
+<text x="500" y="76" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="38" font-weight="700">Uma aplicação, várias responsabilidades</text>
+<rect x="100" y="120" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="163" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Interface</text>
+<text x="500" y="201" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Conteúdo, interação e feedback</text>
+<rect x="100" y="270" width="800" height="110" rx="20" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="500" y="313" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Regras e serviços</text>
+<text x="500" y="351" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Operações, permissões e integrações</text>
+<rect x="100" y="420" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="463" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Dados</text>
+<text x="500" y="501" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Persistência, consultas e consistência</text>
+<rect x="100" y="570" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="613" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Operação</text>
+<text x="500" y="651" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Entrega, observação e recuperação</text>
+<text x="500" y="775" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="23">Visão de responsabilidades · não é uma sequência rígida</text>
+</svg>

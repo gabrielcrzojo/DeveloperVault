@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Pyperclip — texto no clipboard</title>
+<desc id="desc">Pyperclip copia texto para o clipboard e lê seu conteúdo; paste() não realiza uma colagem na interface.</desc>
+<rect width="1000" height="590" rx="24" fill="#101827"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8" fill="#94a3b8"/></marker></defs>
+<text x="44" y="62" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start">Pyperclip — texto no clipboard</text>
+<text x="44" y="102" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Copiar e ler texto não exige controlar o mouse ou a janela.</text>
+<rect x="44" y="145" width="284" height="224" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="62" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">copy(texto)</text>
+<text x="62" y="230" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">O script fornece uma</text>
+<text x="62" y="259" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">string.</text>
+<path d="M332 257H350" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="358" y="145" width="284" height="224" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="376" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">Clipboard</text>
+<text x="376" y="230" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">O sistema mantém o</text>
+<text x="376" y="259" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">texto copiado.</text>
+<path d="M646 257H664" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="672" y="145" width="284" height="224" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="690" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">paste()</text>
+<text x="690" y="230" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">O script lê o texto</text>
+<text x="690" y="259" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">disponível no clipboard.</text>
+<rect x="44" y="404" width="912" height="148" rx="14" fill="#0b1220" stroke="#334155"/>
+<text x="64" y="435" fill="#67e8f9" font-family="Noto Sans,sans-serif" font-size="14" font-weight="700" text-anchor="start">EXEMPLO / LEITURA DO DIAGRAMA</text>
+<text x="64" y="462" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start">pyperclip.copy(&#x27;Estudar Python&#x27;)</text>
+<text x="64" y="486" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start">texto = pyperclip.paste()</text>
+<text x="64" y="510" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start"># paste() lê o clipboard; não simula Ctrl+V em outra janela.</text>
+</svg>

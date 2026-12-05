@@ -22,3 +22,8 @@
 .note-list,.reader-scroll{overscroll-behavior:contain}
 .reader-scroll{scroll-behavior:auto;overflow-anchor:none}
 .note-list a,.related-notes a,.graph-controls button{transition:background-color .12s ease-out,color .12s ease-out,border-color .12s ease-out}
+
+/* Compact technology identity inside notes; graph sizing is independent. */
+.markdown-body img.technology-icon{width:24px;height:24px;object-fit:contain;vertical-align:middle;margin:0 8px 0 0;border-radius:5px;flex-shrink:0}
+.markdown-body p:has(>img.technology-icon){display:flex;align-items:center;gap:4px;font-size:14px;line-height:1.5;margin:0 0 24px}
+.markdown-body p:has(>img.technology-icon)>a{min-width:0}

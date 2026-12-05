@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="810" viewBox="0 0 1000 810" role="img" aria-labelledby="title desc">
+<title id="title">Da fonte à leitura</title>
+<desc id="desc">Conteúdo e configuração: Texto, exemplos, imagens e navegação. Geração: Parser, templates e recursos do site. Publicação: Arquivos distribuídos por servidor ou CDN. Leitura e revisão: Uso real orienta a próxima atualização</desc>
+<rect width="100%" height="100%" rx="24" fill="#101827"/>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="#94a3b8"/></marker></defs>
+<text x="500" y="76" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="38" font-weight="700">Da fonte à leitura</text>
+<rect x="100" y="120" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="163" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Conteúdo e configuração</text>
+<text x="500" y="201" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Texto, exemplos, imagens e navegação</text>
+<path d="M500 234V262" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="100" y="270" width="800" height="110" rx="20" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="500" y="313" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Geração</text>
+<text x="500" y="351" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Parser, templates e recursos do site</text>
+<path d="M500 384V412" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="100" y="420" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="463" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Publicação</text>
+<text x="500" y="501" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Arquivos distribuídos por servidor ou CDN</text>
+<path d="M500 534V562" stroke="#94a3b8" stroke-width="2.5" marker-end="url(#arrow)"/>
+<rect x="100" y="570" width="800" height="110" rx="20" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="500" y="613" text-anchor="middle" fill="#f1f5f9" font-family="sans-serif" font-size="32" font-weight="600">Leitura e revisão</text>
+<text x="500" y="651" text-anchor="middle" fill="#cbd5e1" font-family="sans-serif" font-size="26">Uso real orienta a próxima atualização</text>
+<text x="500" y="775" text-anchor="middle" fill="#94a3b8" font-family="sans-serif" font-size="23">A qualidade do conteúdo precisa acompanhar a evolução do software</text>
+</svg>

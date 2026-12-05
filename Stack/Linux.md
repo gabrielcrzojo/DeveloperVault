@@ -1,4 +1,10 @@
+![Logo de Linux|24x24](../View/assets/icons/linux.svg) [Documentação oficial](https://docs.kernel.org/)
+
 **Linux** é um kernel livre e de código aberto que constitui a base de diversos sistemas operacionais, conhecidos como distribuições Linux. É responsável por gerenciar processos, memória, dispositivos, sistemas de arquivos e a comunicação entre hardware e software. É amplamente utilizado em servidores, computadores pessoais, ambientes de desenvolvimento e infraestrutura de computação em nuvem. Destaca-se pela estabilidade, segurança, flexibilidade e capacidade de personalização.
+
+![Aplicações usam serviços do sistema; o kernel coordena recursos e dispositivos.](../View/assets/notes/Custom/linux.svg)
+
+*Aplicações usam serviços do sistema; o kernel coordena recursos e dispositivos.*
 
 **Current distro:** Fedora Linux 43  
 **Package Manager:** DNF5 (`dnf`)  
@@ -143,5 +149,23 @@
 ---
 
 **Observações:** Os comandos DNF apresentados são voltados ao Fedora tradicional (Workstation/Server). Variantes Atomic, como Silverblue, utilizam outro modelo de gerenciamento do sistema, baseado em `rpm-ostree`. Alguns utilitários podem precisar ser instalados separadamente.
+
+## Roteiro de diagnóstico
+
+Antes de mudar configurações, identifique a camada do problema. Uma aplicação inacessível pode estar parada, escutando na interface errada, sem permissão de arquivo ou sem acesso à rede.
+
+| Pergunta | Primeiro ponto de observação |
+| --- | --- |
+| Qual sistema está em uso? | `/etc/os-release` |
+| O processo está ativo? | `ps`, `systemctl status` |
+| Existe uma porta em escuta? | `ss -tuln` |
+| O serviço registrou erros? | `journalctl -u serviço` |
+| Há espaço e memória disponíveis? | `df -h`, `free -h` |
+
+## Exemplo de sequência
+
+Para um serviço gerenciado por systemd, leia seu estado, consulte os logs e confirme a configuração antes de reiniciá-lo. Registre o erro original para comparar depois da correção.
+
+> **Hábito útil:** prefira comandos de inspeção no início do diagnóstico. Elevar privilégios ou ampliar permissões sem entender a causa pode esconder o problema e criar outro.
 
 [[Tools]]

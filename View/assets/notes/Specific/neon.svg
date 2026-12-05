@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Neon — compute e armazenamento</title>
+<desc id="desc">No Neon, o compute executa consultas PostgreSQL enquanto o armazenamento mantém os dados separadamente.</desc>
+<rect width="1000" height="590" rx="24" fill="#101827"/>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L7 4L0 8" fill="#94a3b8"/></marker></defs>
+<text x="44" y="62" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="32" font-weight="700" text-anchor="start">Neon — compute e armazenamento</text>
+<text x="44" y="102" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400" text-anchor="start">Visão conceitual da separação entre processamento e persistência.</text>
+<rect x="44" y="145" width="284" height="224" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="62" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">Aplicação</text>
+<text x="62" y="230" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">Abre uma conexão</text>
+<text x="62" y="259" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">compatível com</text>
+<text x="62" y="288" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">PostgreSQL.</text>
+<path d="M332 257H350" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="358" y="145" width="284" height="224" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="376" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">Compute</text>
+<text x="376" y="212" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">PostgreSQL</text>
+<text x="376" y="260" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">Executa consultas e</text>
+<text x="376" y="289" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">processa conexões.</text>
+<path d="M646 257H664" fill="none" stroke="#94a3b8" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="672" y="145" width="284" height="224" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="690" y="182" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="23" font-weight="700" text-anchor="start">Armazenamento</text>
+<text x="690" y="230" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">Mantém os dados</text>
+<text x="690" y="259" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">independentemente do</text>
+<text x="690" y="288" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400" text-anchor="start">compute.</text>
+<rect x="44" y="404" width="912" height="148" rx="14" fill="#0b1220" stroke="#334155"/>
+<text x="64" y="435" fill="#67e8f9" font-family="Noto Sans,sans-serif" font-size="14" font-weight="700" text-anchor="start">EXEMPLO / LEITURA DO DIAGRAMA</text>
+<text x="64" y="462" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start">Compute: capacidade de executar consultas.</text>
+<text x="64" y="486" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start">Storage: persistência dos dados.</text>
+<text x="64" y="510" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="17" font-weight="400" text-anchor="start">Separar as funções permite administrar essas capacidades.</text>
+</svg>

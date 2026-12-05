@@ -94,6 +94,18 @@ export async function createVault(directory) {
         },
       }],
       renderer: {
+        image(token) {
+          // Notes use paths relative to Stack/ in Obsidian; the published
+          // reader serves the same bundled assets from the site root.
+          const localPath = path.posix.normalize(path.posix.join('Stack', path.posix.dirname(note.id), token.href));
+          const src = localPath.startsWith('View/assets/') ? localPath.slice('View/'.length) : token.href;
+          // Obsidian supports ![description|widthxheight](image.svg).
+          const size = /^(.*)\|([1-9]\d{0,3})(?:x([1-9]\d{0,3}))?$/.exec(token.text);
+          const alt = size ? size[1] : token.text;
+          const dimensions = size ? ` width="${size[2]}"${size[3] ? ` height="${size[3]}"` : ''}` : '';
+          const iconClass = src.startsWith('assets/icons/') ? ' class="technology-icon"' : '';
+          return `<img src="${escape(src)}" alt="${escape(alt)}"${dimensions}${iconClass}${token.title ? ` title="${escape(token.title)}"` : ''}>`;
+        },
         heading(token) {
           const base = headingId(token.text);
           const count = usedHeadings.get(base) || 0;
@@ -115,7 +127,7 @@ export async function createVault(directory) {
     });
     note.html = sanitizeHtml(parser.parse(note.markdown), {
       allowedTags: sanitizeHtml.defaults.allowedTags.concat(['img']),
-      allowedAttributes: { ...sanitizeHtml.defaults.allowedAttributes, '*': ['class', 'id', 'title'], a: ['href', 'target', 'rel'], img: ['src', 'alt', 'title'] },
+      allowedAttributes: { ...sanitizeHtml.defaults.allowedAttributes, '*': ['class', 'id', 'title'], a: ['href', 'target', 'rel'], img: ['src', 'alt', 'title', 'width', 'height'] },
       allowedSchemes: ['http', 'https', 'mailto'],
       allowProtocolRelative: false,
     });

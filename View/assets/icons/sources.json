@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "react",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    "source": "Devicon",
+    "originalSha256": "5825b649c8c04dec13ecf01d0182401bd0ec71789d2fa06224866d882cd1515f",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "typescript",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "source": "Devicon",
+    "originalSha256": "c9191199f4049920c2fc19035b8a6664f37f4689fcd9e8434e786097e78863f0",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "javascript",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg",
+    "source": "Devicon",
+    "originalSha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "html5",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg",
+    "source": "Devicon",
+    "originalSha256": "34826e5b3315daadf4fa15f723a3c1d5ba4a89277bfd94e22ac4d7d3d54338c5",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "css3",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg",
+    "source": "Devicon",
+    "originalSha256": "36b7d94b657d571d3f94042acbf6a4c86a5301a222f83f4b4583ad2acf6e297d",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "python",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "source": "Devicon",
+    "originalSha256": "71493b4a732f0532b3a03a7a95da3ee11a65766367c8303b901ffbe7bf91a3a2",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "nodejs",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+    "source": "Devicon",
+    "originalSha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "bun",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/bun/bun-original.svg",
+    "source": "Devicon",
+    "originalSha256": "54664655dec93da013d1fe8f8e1bf3311054708a17b445fdde319e0d7011f93c",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "nextjs",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    "source": "Devicon",
+    "originalSha256": "d9435c4ede7133b376c0173a80226bb3856729366707cd96e9a66e39448d0288",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "vitejs",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg",
+    "source": "Devicon",
+    "originalSha256": "f84e50febcb3a2a81399c9a1ae76d96dc235428202f91610b6f36bfb5b62051a",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "tailwindcss",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg",
+    "source": "Devicon",
+    "originalSha256": "f8cec54589553807eb603bcaf4e056aa090196211698b056542e3cc62a2f3448",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "fastapi",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg",
+    "source": "Devicon",
+    "originalSha256": "7ef41f6a363b00ff595e6d0b933c025c92cbfae29dc1df24b2f6eb8b476ee486",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "flask",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg",
+    "source": "Devicon",
+    "originalSha256": "7a27bb8cb739a080c285066c16c75828bc2eca4d76fa06eff76d556e0274a9d7",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "sqlalchemy",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg",
+    "source": "Devicon",
+    "originalSha256": "f7cd6f77f031d112250e3fff789a616d5fdd9a7be95856cf3adf1c9d7e30882a",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "postgresql",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+    "source": "Devicon",
+    "originalSha256": "f220a436258ed014c512ba4f9c0de6b9e5c2c4b55331a0a29f8c7a1a12c36443",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "redis",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg",
+    "source": "Devicon",
+    "originalSha256": "4707378b190878f36f7e6e1c01fa3ee7e7884c76101809d191dddd943a2e6bdb",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "supabase",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg",
+    "source": "Devicon",
+    "originalSha256": "bb8d502577de5e864437542bc2655b5d4d4782589386fc4583d912f46ac73181",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "git",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+    "source": "Devicon",
+    "originalSha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "github",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+    "source": "Devicon",
+    "originalSha256": "45262793de6292206a895ed63593cdb1eaed82074173f7f4b5bdb3e427ca805a",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "docker",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+    "source": "Devicon",
+    "originalSha256": "3fd830ea69431ed7a0b8d068cd5b34ad3f00a1a78195d50f13ff56713f2462e1",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "linux",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+    "source": "Devicon",
+    "originalSha256": "cf50ae4a263c6142963fad3561f7cb0311d0d41cc6189eadfb34f81a8a36acb0",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "pandas",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg",
+    "source": "Devicon",
+    "originalSha256": "0051003a5e5f8739c3304386456843a51be4717dab49c4fea6732ecc6e891b3d",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "numpy",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg",
+    "source": "Devicon",
+    "originalSha256": "efd53b9bf8637500d43ece39fe7ac43c972066f7166e408c5fd13e7cb73d7a05",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "vercel",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vercel/vercel-original.svg",
+    "source": "Devicon",
+    "originalSha256": "ab2bb3dfbed3aa637dc1847e42d1a576e50b0d7717092d781ab43e91073ace23",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "swagger",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/swagger/swagger-original.svg",
+    "source": "Devicon",
+    "originalSha256": "131cccbc020a496396df7856b7737f09fbe27e970dbd03e90401f4b86e408835",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "openapi",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/openapi/openapi-original.svg",
+    "source": "Devicon",
+    "originalSha256": "ddb256e268a9e147d4edc6411062fe02b3c9fdd4b3b657d74aee15c4e6206e16",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "markdown",
+    "url": "https://raw.githubusercontent.com/devicons/devicon/master/icons/markdown/markdown-original.svg",
+    "source": "Devicon",
+    "originalSha256": "9d0c0aeff8d36500dd4023a50bf9bfd7152541402eab1ae8fcd7b86cdcb91853",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "pydantic",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/pydantic.svg",
+    "source": "Simple Icons",
+    "originalSha256": "68cfc07f02413da0c03bb7f768e38dc5cf385b0b0a830909b5cb7507ad6f0c84",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "neon",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/neon.svg",
+    "source": "Simple Icons",
+    "originalSha256": "5750d31d5f07d3e5bcf7db3d7202111f863d39cb2f78aeeec0987a427819387e",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "docusaurus",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/docusaurus.svg",
+    "source": "Simple Icons",
+    "originalSha256": "3533526b637f5f6c61c3dc3e1de146cdb62ea582037edddd79a8290824bda22e",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "materialformkdocs",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/materialformkdocs.svg",
+    "source": "Simple Icons",
+    "originalSha256": "d159f32c3c5772576c28c3e481bfe679261689bdf2087857f37b4750076f1732",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "mlflow",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mlflow.svg",
+    "source": "Simple Icons",
+    "originalSha256": "686679a10a6bdf1029ec4103bec15d8aec365a2be39f6b840992c597e2c76d45",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "posthog",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/posthog.svg",
+    "source": "Simple Icons",
+    "originalSha256": "5bf868765c8159a0d308d5577c86f2fc2f76d63795182a5a39bc362d5d4329f1",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "upstash",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/upstash.svg",
+    "source": "Simple Icons",
+    "originalSha256": "a4a5e46e5be6ad38140cd3ad59dec2022ccbe6aba6d9ffaf67ee6d376c179f1e",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "mintlify",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/mintlify.svg",
+    "source": "Simple Icons",
+    "originalSha256": "a710b348a80536c41fccdf1078f1acc2f6bdb6b5054a91d8102dec2e18b34d22",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "tanstack",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/tanstack.svg",
+    "source": "Simple Icons",
+    "originalSha256": "3aa4e670b7f4fc7b097809c7057c962a8d447d816c80a105cf45bcd0b7f7143b",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "json",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/json.svg",
+    "source": "Simple Icons",
+    "originalSha256": "8cbb06b00889977af13c20b92c4ff8b1c3913f340db49070abc1d582c1e06d5b",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "zensical",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/zensical.svg",
+    "source": "Simple Icons",
+    "originalSha256": "ad80a988d88a559bfc88c5236863eec18eb985e45b0d38d18e0dc1c0941fc35b",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  }
+]
