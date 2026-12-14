@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Blob e armazenamento</title>
+<desc id="desc">A aplicação pode guardar os bytes do PDF no banco ou armazenar o arquivo como objeto e registrar sua chave no banco.</desc>
+<rect width="1000" height="590" rx="24" fill="#101827"/>
+<text x="44" y="67" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="34" font-weight="700">Blob e armazenamento</text>
+<text x="44" y="107" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400">Dois lugares para persistir os bytes de um PDF.</text>
+<rect x="44" y="152" width="432" height="216" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="66" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Banco relacional</text>
+<text x="66" y="243" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">A linha guarda os metadados</text>
+<text x="66" y="277" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">e os bytes em uma coluna</text>
+<text x="66" y="311" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">binária, como bytea.</text>
+<rect x="524" y="152" width="432" height="216" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="546" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Armazenamento de objetos</text>
+<text x="546" y="243" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">O serviço guarda os bytes pela chave.</text>
+<text x="546" y="277" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">A linha no banco guarda os metadados</text>
+<text x="546" y="311" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">e a chave para localizar o objeto.</text>
+<rect x="44" y="409" width="912" height="141" rx="16" fill="#0b1220" stroke="#334155"/>
+<text x="66" y="444" fill="#67e8f9" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700">EXEMPLO</text>
+<text x="66" y="482" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">Banco: id = 42, nome = contrato.pdf, bytes = …</text>
+<text x="66" y="516" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">Objeto: chave = documentos/42.pdf → bytes do PDF</text>
+</svg>

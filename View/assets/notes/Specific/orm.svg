@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Mapeamento objeto-relacional</title>
+<desc id="desc">O mapeamento associa os atributos de uma tarefa às colunas da tabela e usa a chave estrangeira para representar o responsável.</desc>
+<rect width="1000" height="590" rx="24" fill="#101827"/>
+<text x="44" y="67" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="34" font-weight="700">Mapeamento objeto-relacional</text>
+<text x="44" y="107" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400">O exemplo associa uma tarefa ao usuário responsável.</text>
+<rect x="44" y="152" width="432" height="216" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="66" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Objeto na aplicação</text>
+<text x="66" y="243" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">id = 42</text>
+<text x="66" y="277" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">titulo = &quot;Revisar relatório&quot;</text>
+<text x="66" y="311" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">responsavelId = 7</text>
+<rect x="524" y="152" width="432" height="216" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="546" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Linha na tabela tarefas</text>
+<text x="546" y="243" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">id = 42</text>
+<text x="546" y="277" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">titulo = Revisar relatório</text>
+<text x="546" y="311" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="19" font-weight="400">responsavel_id = 7 → usuarios.id</text>
+<path d="M484 251h32m-25-7-7 7 7 7m18-14 7 7-7 7" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="44" y="409" width="912" height="141" rx="16" fill="#0b1220" stroke="#334155"/>
+<text x="66" y="444" fill="#67e8f9" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700">EXEMPLO</text>
+<text x="66" y="482" fill="#e2e8f0" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">A consulta pode combinar as tabelas pela chave estrangeira.</text>
+<text x="66" y="516" fill="#e2e8f0" font-family="Noto Sans,sans-serif" font-size="19" font-weight="400">Resultado: tarefa “Revisar relatório”, responsável “Ana”.</text>
+</svg>

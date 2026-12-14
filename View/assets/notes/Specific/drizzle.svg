@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="590" viewBox="0 0 1000 590" role="img" aria-labelledby="title desc">
+<title id="title">Drizzle e consultas tipadas</title>
+<desc id="desc">O Drizzle usa a definição da tabela para montar a consulta SQL e inferir o tipo dos resultados no TypeScript.</desc>
+<rect width="1000" height="590" rx="24" fill="#101827"/>
+<text x="44" y="67" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="34" font-weight="700">Drizzle e consultas tipadas</text>
+<text x="44" y="107" fill="#cbd5e1" font-family="Noto Sans,sans-serif" font-size="21" font-weight="400">O esquema descreve a tabela e os tipos usados na consulta.</text>
+<rect x="44" y="152" width="432" height="216" rx="16" fill="#1e293b" stroke="#64748b" stroke-width="2"/>
+<text x="66" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Esquema TypeScript</text>
+<text x="66" y="243" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">tarefas.titulo → text().notNull()</text>
+<text x="66" y="277" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">tarefas.concluida → boolean()</text>
+<text x="66" y="311" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">As colunas descrevem a tabela.</text>
+<rect x="524" y="152" width="432" height="216" rx="16" fill="#164e63" stroke="#22d3ee" stroke-width="2"/>
+<text x="546" y="195" fill="#f1f5f9" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700">Consulta e resultado</text>
+<text x="546" y="243" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">select({ titulo: tarefas.titulo })</text>
+<text x="546" y="277" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">where(eq(tarefas.concluida, false))</text>
+<text x="546" y="311" fill="#cbd5e1" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">Tipo inferido: { titulo: string }[]</text>
+<path d="M485 251h30m-7-7 7 7-7 7" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<rect x="44" y="409" width="912" height="141" rx="16" fill="#0b1220" stroke="#334155"/>
+<text x="66" y="444" fill="#67e8f9" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700">EXEMPLO</text>
+<text x="66" y="482" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">SQL equivalente</text>
+<text x="66" y="516" fill="#e2e8f0" font-family="Noto Sans Mono,monospace" font-size="18" font-weight="400">SELECT titulo FROM tarefas WHERE concluida = false;</text>
+</svg>

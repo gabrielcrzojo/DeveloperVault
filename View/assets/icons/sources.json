@@ -264,5 +264,12 @@
     "source": "Simple Icons",
     "originalSha256": "ad80a988d88a559bfc88c5236863eec18eb985e45b0d38d18e0dc1c0941fc35b",
     "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
+  },
+  {
+    "slug": "drizzle",
+    "url": "https://raw.githubusercontent.com/simple-icons/simple-icons/16.41.0/icons/drizzle.svg",
+    "source": "Simple Icons",
+    "originalSha256": "dbe13ddf4a2c69ee6379e29edcd82584c13499b59304d94b2d29631527b9a46d",
+    "presentation": "Original SVG artwork nested inside a light 32×32 tile; 24×24 artwork area. Displayed at 24 CSS pixels in notes."
   }
 ]

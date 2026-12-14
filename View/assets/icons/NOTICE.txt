@@ -7,3 +7,5 @@ Brand names and trademarks remain the property of their respective owners.
 Each original SVG is preserved inside a light presentation tile for readability
 in both light and dark Obsidian themes. Source URLs and original SHA-256 hashes
 are recorded in sources.json. No external image request is needed while reading.
+
+Drizzle artwork: Simple Icons 16.41.0; source and hash in sources.json.
